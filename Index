@@ -1,0 +1,173 @@
+HTML
+1
+<!DOCTYPE html>
+2
+<html lang="en">
+3
+<head>
+4
+<meta charset="UTF-8">
+5
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+6
+<title>Sparkle Twist | Fine Jewellery</title>
+7
+style.css
+8
+</head>
+9
+ 
+10
+<body>
+11
+ 
+12
+<header>
+13
+<div class="container">
+14
+.jpg" alt="Sparkle Twist Logo" class="logo">
+15
+<nav>
+16
+#home
+17
+#galleryCollections</a>
+18
+#about
+19
+#contact
+20
+</nav>
+21
+</div>
+22
+</header>
+23
+ 
+24
+<section id="home" class="hero">
+25
+<div class="overlay">
+26
+<h1>Timeless Beauty. Ethical Brilliance.</h1>
+27
+<p>Fine Jewellery • Real Gold • Certified Lab Grown Diamonds</p>
+28
+contact" class="btn">Enquire Today</a>
+29
+</div>
+30
+</section>
+31
+ 
+32
+<section id="gallery" class="features">
+33
+<h2>Why Choose Sparkle Twist?</h2>
+34
+ 
+35
+<div class="cards">
+36
+<div class="card">
+37
+<h3>Real Gold</h3>
+38
+<p>Available in 10K, 14K and 18K Gold.</p>
+39
+</div>
+40
+ 
+41
+<div class="card">
+42
+<h3>Certified Diamonds</h3>
+43
+<p>Quality lab-grown diamonds with certification.</p>
+44
+</div>
+45
+ 
+46
+<div class="card">
+47
+<h3>Custom Designs</h3>
+48
+<p>Crafted to tell your unique story.</p>
+49
+</div>
+50
+ 
+51
+<div class="card">
+52
+<h3>Secure Delivery</h3>
+53
+<p>Beautiful packaging and fast dispatch.</p>
+54
+</div>
+55
+</div>
+56
+</section>
+57
+ 
+58
+<section id="about">
+59
+<div class="content">
+60
+<h2>About Sparkle Twist</h2>
+61
+<p>
+62
+Sparkle Twist specialises in elegant jewellery featuring
+63
+real gold and certified lab-grown diamonds. Our mission
+64
+is to create timeless pieces that celebrate life's most
+65
+precious moments.
+66
+</p>
+67
+</div>
+68
+</section>
+69
+ 
+70
+<section id="contact">
+71
+<h2>Contact Us</h2>
+72
+ 
+73
+<form>
+74
+<input type="text" placeholder="Name" required>
+75
+<input type="email" placeholder="Email" required>
+76
+<textarea placeholder="Your Message"></textarea>
+77
+<button type="submit">Send Message</button>
+78
+</form>
+79
+</section>
+80
+ 
+81
+<footer>
+82
+<p>© 2026 Sparkle Twist. All Rights Reserved.</p>
+83
+</footer>
+84
+ 
+85
+</body>
+86
+</html>
